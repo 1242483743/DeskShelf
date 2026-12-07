@@ -1,0 +1,4 @@
+qa/test-*/
+qa/ui-*/
+qa/ui-session/
+*.tmp

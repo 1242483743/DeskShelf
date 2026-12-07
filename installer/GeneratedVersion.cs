@@ -1,0 +1,1 @@
+[assembly: System.Reflection.AssemblyTitle("DeskShelf 安装")][assembly: System.Reflection.AssemblyVersion("1.18.0.0")]
