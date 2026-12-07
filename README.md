@@ -1,4 +1,13 @@
-﻿# DeskShelf 桌面收纳 v1.18
+# DeskShelf 桌面收纳 v1.18
+
+<p align="center"><img src="docs/media/icons-fit-6-1.75.png" width="330" alt="DeskShelf 收纳盒与演示文件"></p>
+
+把文件和快捷方式分进桌面收纳盒，常用的东西伸手就能找到。
+
+[下载安装版](https://github.com/1242483743/DeskShelf/releases/download/v1.18/DeskShelf-Setup-v1.18.exe) · [下载便携版](https://github.com/1242483743/DeskShelf/releases/download/v1.18/DeskShelf-v1.18-Portable.zip) · [使用说明](使用说明.md)
+
+演示截图使用示例文件，不含个人资料。
+
 
 WPF 原生 Windows 桌面收纳工具。每个收纳盒都是独立的 Window / HWND，支持映射引用、真实文件夹同步、已有文件夹实时视图、跨窗拖放、多选、搜索、系统图标、撤销和托盘。无浏览器内核及联网请求。
 
@@ -116,9 +125,3 @@ $p.ExitCode
 只整理已有安装文件时，先运行 `.\organize-versions.ps1 -Preview` 查看计划，再运行 `.\organize-versions.ps1`；脚本按 `src/Program.cs` 中的版本判断新旧，也可指定 `-Version 1.6.1`。
 
 日常改动默认只进行后台编译和不弹窗的检查。上面的 `--ui-test` 以及安装包界面测试会操作桌面，需在用户明确要求时再运行。
-
-## 发布与界面预览
-
-[前往 GitHub Releases 下载](https://github.com/1242483743/DeskShelf/releases/latest)。安装版与便携版均在发布页。预览使用演示文件名。
-
-<img src="docs/media/icons-fit-6-1.75.png" width="330" alt="DeskShelf 收纳盒与演示文件">
