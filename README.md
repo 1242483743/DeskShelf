@@ -119,6 +119,6 @@ $p.ExitCode
 
 ## 发布与界面预览
 
-[前往 GitHub Releases 下载](../../releases)。安装版与便携版均在发布页。预览使用演示文件名。
+[前往 GitHub Releases 下载](https://github.com/1242483743/DeskShelf/releases/latest)。安装版与便携版均在发布页。预览使用演示文件名。
 
 <img src="docs/media/icons-fit-6-1.75.png" width="330" alt="DeskShelf 收纳盒与演示文件">
